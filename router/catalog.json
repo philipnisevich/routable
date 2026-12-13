@@ -1,12 +1,13 @@
-[
-  {
-    "id": "groq/whisper-large-v3-turbo",
-    "vendor": "Groq",
-    "name": "Whisper Large v3 Turbo",
-    "access": "vendor-direct",
-    "pricePerMinute": 0.000667,
-    "languages": ["en", "es", "fr", "de", "pt"],
+[{
+    "id": "groq/whisper-large-v3-turbo", "vendor": "Groq", "name": "Whisper Large v3 Turbo", "access": "vendor-direct", "pricePerMinute": 0.000667, "languages": [
+      "en", "es", "fr", "de", "pt"],
     "status": "routed",
+    "bench": {
+      "wer": 0.029,
+      "latencyP50Ms": 193,
+      "clips": 20,
+      "date": "2026-12-13"
+    },
     "addedAt": "2026-10-02"
   },
   {
@@ -17,6 +18,28 @@
     "pricePerMinute": 0.0025,
     "languages": ["en", "es", "fr", "de"],
     "status": "routed",
+    "bench": {
+      "wer": 0.0156,
+      "latencyP50Ms": 3649,
+      "clips": 20,
+      "date": "2026-12-13"
+    },
     "addedAt": "2026-08-19"
+  },
+  {
+    "id": "google/gemini-3.5-transcribe",
+    "vendor": "google",
+    "name": "Gemini 3.5 Transcribe",
+    "access": "ai-gateway",
+    "pricePerMinute": 0.00624,
+    "languages": ["en", "multilingual"],
+    "status": "routed",
+    "bench": {
+      "wer": 0.029,
+      "latencyP50Ms": 1322,
+      "clips": 20,
+      "date": "2026-12-13"
+    },
+    "addedAt": "2026-12-13"
   }
 ]
