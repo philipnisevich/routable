@@ -37,7 +37,7 @@
     "addedAt": "2026-08-19",
     "bench": {
       "wer": 0.0156,
-      "latencyP50Ms": 3808,
+      "latencyP50Ms": 3523,
       "clips": 20,
       "date": "2026-12-14"
     }
@@ -54,7 +54,7 @@
     "status": "routed",
     "bench": {
       "wer": 0.0246,
-      "latencyP50Ms": 358,
+      "latencyP50Ms": 375,
       "clips": 20,
       "date": "2026-12-14"
     },
@@ -73,6 +73,24 @@
     "bench": {
       "wer": 0.029,
       "latencyP50Ms": 328,
+      "clips": 20,
+      "date": "2026-12-14"
+    },
+    "addedAt": "2026-12-14"
+  },
+  {
+    "id": "inworld/inworld-stt-1",
+    "vendor": "Inworld",
+    "name": "STT-1",
+    "access": "ai-gateway",
+    "pricePerMinute": 0.0025,
+    "languages": [
+      "multilingual"
+    ],
+    "status": "routed",
+    "bench": {
+      "wer": 0.0223,
+      "latencyP50Ms": 252,
       "clips": 20,
       "date": "2026-12-14"
     },
