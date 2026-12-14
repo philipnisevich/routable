@@ -37,9 +37,9 @@
     "addedAt": "2026-08-19",
     "bench": {
       "wer": 0.0156,
-      "latencyP50Ms": 3623,
+      "latencyP50Ms": 3808,
       "clips": 20,
-      "date": "2026-12-13"
+      "date": "2026-12-14"
     }
   },
   {
@@ -54,10 +54,28 @@
     "status": "routed",
     "bench": {
       "wer": 0.0246,
-      "latencyP50Ms": 448,
+      "latencyP50Ms": 358,
       "clips": 20,
-      "date": "2026-12-13"
+      "date": "2026-12-14"
     },
     "addedAt": "2026-12-13"
+  },
+  {
+    "id": "microsoft/mai-transcribe-2.5",
+    "vendor": "microsoft",
+    "name": "MAI-Transcribe-2.5",
+    "access": "ai-gateway",
+    "pricePerMinute": 0.001667,
+    "languages": [
+      "multilingual"
+    ],
+    "status": "routed",
+    "bench": {
+      "wer": 0.029,
+      "latencyP50Ms": 328,
+      "clips": 20,
+      "date": "2026-12-14"
+    },
+    "addedAt": "2026-12-14"
   }
 ]
